@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agri-distress
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: agri-distress
+  template:
+    metadata:
+      labels:
+        app: agri-distress
+    spec:
+      containers:
+        - name: agri-distress-app
+          image: agri-distress-app:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8501
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 8501
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 8501
+            initialDelaySeconds: 30
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi

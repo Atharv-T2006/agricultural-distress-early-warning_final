@@ -1,0 +1,242 @@
+artifact_path: file:C:/Users/Lenovo/Downloads/DataScience_AV_/agricultural-distress-early-warning/mlruns/1/models/m-6504eb319c1e4a949535b8d462964885/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.6
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - __main__.ScaledKNNImputer
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-6504eb319c1e4a949535b8d462964885
+model_size_bytes: 22918617
+model_uuid: m-6504eb319c1e4a949535b8d462964885
+prompts: null
+run_id: 699ff06f4c6f4e9daa31e9de7cf9a3d7
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "RICE AREA (1000 ha)__lag1", "required": true},
+    {"type": "double", "name": "RICE PRODUCTION (1000 tons)__lag1", "required": true},
+    {"type": "double", "name": "RICE YIELD (Kg per ha)__lag1", "required": true},
+    {"type": "double", "name": "PEARL MILLET AREA (1000 ha)__lag1", "required": true},
+    {"type": "double", "name": "PEARL MILLET PRODUCTION (1000 tons)__lag1", "required":
+    true}, {"type": "double", "name": "PEARL MILLET YIELD (Kg per ha)__lag1", "required":
+    true}, {"type": "double", "name": "CHICKPEA AREA (1000 ha)__lag1", "required":
+    true}, {"type": "double", "name": "CHICKPEA PRODUCTION (1000 tons)__lag1", "required":
+    true}, {"type": "double", "name": "CHICKPEA YIELD (Kg per ha)__lag1", "required":
+    true}, {"type": "double", "name": "GROUNDNUT AREA (1000 ha)__lag1", "required":
+    true}, {"type": "double", "name": "GROUNDNUT PRODUCTION (1000 tons)__lag1", "required":
+    true}, {"type": "double", "name": "GROUNDNUT YIELD (Kg per ha)__lag1", "required":
+    true}, {"type": "double", "name": "SUGARCANE AREA (1000 ha)__lag1", "required":
+    true}, {"type": "double", "name": "SUGARCANE PRODUCTION (1000 tons)__lag1", "required":
+    true}, {"type": "double", "name": "SUGARCANE YIELD (Kg per ha)__lag1", "required":
+    true}, {"type": "double", "name": "GROSS CROPPED AREA (1000 ha)__lag1", "required":
+    true}, {"type": "double", "name": "NITROGEN CONSUMPTION (tons)__lag1", "required":
+    true}, {"type": "double", "name": "PHOSPHATE CONSUMPTION (tons)__lag1", "required":
+    true}, {"type": "double", "name": "POTASH CONSUMPTION (tons)__lag1", "required":
+    true}, {"type": "double", "name": "TOTAL FERTILISER CONSUMPTION (tons)__lag1",
+    "required": true}, {"type": "double", "name": "GROSS IRRIGATED AREA (1000 ha)__lag1",
+    "required": true}, {"type": "double", "name": "JANUARY MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "FEBRUARY MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "MARCH MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "APRIL MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "MAY MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "JUNE MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "JULY MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "AUGUST MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "SEPTEMBER MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "OCTOBER MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "NOVEMBER MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "DECEMBER MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "Winter JAN-FEB MAXIMUM TEMPERATURE
+    (Centigrate)__lag1", "required": true}, {"type": "double", "name": "Summer MAR-MAY
+    MAXIMUM TEMPERATURE (Centigrate)__lag1", "required": true}, {"type": "double",
+    "name": "Rainy JUN-SEP MAXIMUM TEMPERATURE (Centigrate)__lag1", "required": true},
+    {"type": "double", "name": "Autumn OCT-DEC MAXIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "JANUARY MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "FEBRUARY MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "MARCH MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "APRIL MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "MAY MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "JUNE MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "JULY MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "AUGUST MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "SEPTEMBER MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "OCTOBER MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "NOVEMBER MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "DECEMBER MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "Winter JAN-FEB MINIMUM TEMPERATURE
+    (Centigrate)__lag1", "required": true}, {"type": "double", "name": "Summer MAR-MAY
+    MINIMUM TEMPERATURE (Centigrate)__lag1", "required": true}, {"type": "double",
+    "name": "Rainy JUN-SEP MINIMUM TEMPERATURE (Centigrate)__lag1", "required": true},
+    {"type": "double", "name": "Autumn OCT-DEC MINIMUM TEMPERATURE (Centigrate)__lag1",
+    "required": true}, {"type": "double", "name": "JANUARY PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "FEBRUARY PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "MARCH PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "APRIL PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "MAY PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "JUNE PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "JULY PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "AUGUST PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "SEPTEMBER PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "OCTOBER PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "NOVEMBER PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "DECEMBER PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "Winter JAN-FEB PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "Summer MAR-MAY PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "Rainy JUN-SEP PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "Autumn OCT-DEC PERCIPITATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "JANUARY ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)__lag1", "required": true}, {"type": "double", "name": "FEBRUARY
+    ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required": true}, {"type": "double",
+    "name": "MARCH ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required": true},
+    {"type": "double", "name": "APRIL ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "MAY ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "JUNE ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)__lag1", "required": true}, {"type": "double", "name": "JULY ACTUAL
+    EVAPOTRANSPIRATION (Millimeters)__lag1", "required": true}, {"type": "double",
+    "name": "AUGUST ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required": true},
+    {"type": "double", "name": "SEPTEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "OCTOBER ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)__lag1", "required": true}, {"type": "double", "name": "NOVEMBER
+    ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required": true}, {"type": "double",
+    "name": "DECEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required":
+    true}, {"type": "double", "name": "Winter JAN-FEB ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1",
+    "required": true}, {"type": "double", "name": "Summer MAR-MAY ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)__lag1", "required": true}, {"type": "double", "name": "Rainy JUN-SEP
+    ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required": true}, {"type": "double",
+    "name": "Autumn OCT-DEC ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1", "required":
+    true}, {"type": "double", "name": "JAN WINDSPEED (Meter per second)__lag1", "required":
+    true}, {"type": "double", "name": "FEB WINDSPEED (Meter per second)__lag1", "required":
+    true}, {"type": "double", "name": "MARCH WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "APRIL WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "MAY WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "JUNE WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "JULY WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "AUG WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "SEPT WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "OCT WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "NOV WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "DEC WINDSPEED (Meter per second)__lag1",
+    "required": true}, {"type": "double", "name": "Winter JAN-FEB WINDSPEED (Meter
+    per second)__lag1", "required": true}, {"type": "double", "name": "Summer MAR-MAY
+    WINDSPEED (Meter per second)__lag1", "required": true}, {"type": "double", "name":
+    "Rainy JUN-SEP WINDSPEED (Meter per second)__lag1", "required": true}, {"type":
+    "double", "name": "Autumn OCT-DEC WINDSPEED (Meter per second)__lag1", "required":
+    true}, {"type": "double", "name": "RICE AREA (1000 ha)__lag2", "required": true},
+    {"type": "double", "name": "RICE PRODUCTION (1000 tons)__lag2", "required": true},
+    {"type": "double", "name": "RICE YIELD (Kg per ha)__lag2", "required": true},
+    {"type": "double", "name": "RICE AREA (1000 ha)__lag3", "required": true}, {"type":
+    "double", "name": "RICE PRODUCTION (1000 tons)__lag3", "required": true}, {"type":
+    "double", "name": "RICE YIELD (Kg per ha)__lag3", "required": true}, {"type":
+    "double", "name": "yield_mean_prev3", "required": true}, {"type": "double", "name":
+    "yield_lag1_vs_prev2_3", "required": true}, {"type": "double", "name": "yield_cv_prev3",
+    "required": true}, {"type": "double", "name": "prior_distress_rate", "required":
+    true}, {"type": "double", "name": "state_Andhra Pradesh", "required": true}, {"type":
+    "double", "name": "state_Assam", "required": true}, {"type": "double", "name":
+    "state_Bihar", "required": true}, {"type": "double", "name": "state_Chhattisgarh",
+    "required": true}, {"type": "double", "name": "state_Gujarat", "required": true},
+    {"type": "double", "name": "state_Himachal Pradesh", "required": true}, {"type":
+    "double", "name": "state_Jharkhand", "required": true}, {"type": "double", "name":
+    "state_Karnataka", "required": true}, {"type": "double", "name": "state_Kerala",
+    "required": true}, {"type": "double", "name": "state_Madhya Pradesh", "required":
+    true}, {"type": "double", "name": "state_Maharashtra", "required": true}, {"type":
+    "double", "name": "state_Orissa", "required": true}, {"type": "double", "name":
+    "state_Rajasthan", "required": true}, {"type": "double", "name": "state_Tamil
+    Nadu", "required": true}, {"type": "double", "name": "state_Telangana", "required":
+    true}, {"type": "double", "name": "state_Uttar Pradesh", "required": true}, {"type":
+    "double", "name": "state_Uttarakhand", "required": true}, {"type": "double", "name":
+    "state_West Bengal", "required": true}, {"type": "double", "name": "anom__JANUARY
+    MAXIMUM TEMPERATURE (Centigrate)", "required": true}, {"type": "double", "name":
+    "anom__FEBRUARY MAXIMUM TEMPERATURE (Centigrate)", "required": true}, {"type":
+    "double", "name": "anom__MARCH MAXIMUM TEMPERATURE (Centigrate)", "required":
+    true}, {"type": "double", "name": "anom__APRIL MAXIMUM TEMPERATURE (Centigrate)",
+    "required": true}, {"type": "double", "name": "anom__MAY MAXIMUM TEMPERATURE (Centigrate)",
+    "required": true}, {"type": "double", "name": "anom__JUNE MAXIMUM TEMPERATURE
+    (Centigrate)", "required": true}, {"type": "double", "name": "anom__JULY MAXIMUM
+    TEMPERATURE (Centigrate)", "required": true}, {"type": "double", "name": "anom__AUGUST
+    MAXIMUM TEMPERATURE (Centigrate)", "required": true}, {"type": "double", "name":
+    "anom__SEPTEMBER MAXIMUM TEMPERATURE (Centigrate)", "required": true}, {"type":
+    "double", "name": "anom__Winter JAN-FEB MAXIMUM TEMPERATURE (Centigrate)", "required":
+    true}, {"type": "double", "name": "anom__Summer MAR-MAY MAXIMUM TEMPERATURE (Centigrate)",
+    "required": true}, {"type": "double", "name": "anom__Rainy JUN-SEP MAXIMUM TEMPERATURE
+    (Centigrate)", "required": true}, {"type": "double", "name": "anom__JANUARY MINIMUM
+    TEMPERATURE (Centigrate)", "required": true}, {"type": "double", "name": "anom__FEBRUARY
+    MINIMUM TEMPERATURE (Centigrate)", "required": true}, {"type": "double", "name":
+    "anom__MARCH MINIMUM TEMPERATURE (Centigrate)", "required": true}, {"type": "double",
+    "name": "anom__APRIL MINIMUM TEMPERATURE (Centigrate)", "required": true}, {"type":
+    "double", "name": "anom__MAY MINIMUM TEMPERATURE (Centigrate)", "required": true},
+    {"type": "double", "name": "anom__JUNE MINIMUM TEMPERATURE (Centigrate)", "required":
+    true}, {"type": "double", "name": "anom__JULY MINIMUM TEMPERATURE (Centigrate)",
+    "required": true}, {"type": "double", "name": "anom__AUGUST MINIMUM TEMPERATURE
+    (Centigrate)", "required": true}, {"type": "double", "name": "anom__SEPTEMBER
+    MINIMUM TEMPERATURE (Centigrate)", "required": true}, {"type": "double", "name":
+    "anom__Winter JAN-FEB MINIMUM TEMPERATURE (Centigrate)", "required": true}, {"type":
+    "double", "name": "anom__Summer MAR-MAY MINIMUM TEMPERATURE (Centigrate)", "required":
+    true}, {"type": "double", "name": "anom__Rainy JUN-SEP MINIMUM TEMPERATURE (Centigrate)",
+    "required": true}, {"type": "double", "name": "anom__JANUARY PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__FEBRUARY PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__MARCH PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__APRIL PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__MAY PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__JUNE PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__JULY PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__AUGUST PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__SEPTEMBER PERCIPITATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__Winter JAN-FEB PERCIPITATION
+    (Millimeters)", "required": true}, {"type": "double", "name": "anom__Summer MAR-MAY
+    PERCIPITATION (Millimeters)", "required": true}, {"type": "double", "name": "anom__Rainy
+    JUN-SEP PERCIPITATION (Millimeters)", "required": true}, {"type": "double", "name":
+    "anom__JANUARY ACTUAL EVAPOTRANSPIRATION (Millimeters)", "required": true}, {"type":
+    "double", "name": "anom__FEBRUARY ACTUAL EVAPOTRANSPIRATION (Millimeters)", "required":
+    true}, {"type": "double", "name": "anom__MARCH ACTUAL EVAPOTRANSPIRATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__APRIL ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)", "required": true}, {"type": "double", "name": "anom__MAY ACTUAL
+    EVAPOTRANSPIRATION (Millimeters)", "required": true}, {"type": "double", "name":
+    "anom__JUNE ACTUAL EVAPOTRANSPIRATION (Millimeters)", "required": true}, {"type":
+    "double", "name": "anom__JULY ACTUAL EVAPOTRANSPIRATION (Millimeters)", "required":
+    true}, {"type": "double", "name": "anom__AUGUST ACTUAL EVAPOTRANSPIRATION (Millimeters)",
+    "required": true}, {"type": "double", "name": "anom__SEPTEMBER ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)", "required": true}, {"type": "double", "name": "anom__Winter JAN-FEB
+    ACTUAL EVAPOTRANSPIRATION (Millimeters)", "required": true}, {"type": "double",
+    "name": "anom__Summer MAR-MAY ACTUAL EVAPOTRANSPIRATION (Millimeters)", "required":
+    true}, {"type": "double", "name": "anom__Rainy JUN-SEP ACTUAL EVAPOTRANSPIRATION
+    (Millimeters)", "required": true}, {"type": "double", "name": "anom__JAN WINDSPEED
+    (Meter per second)", "required": true}, {"type": "double", "name": "anom__FEB
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__MARCH
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__APRIL
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__MAY
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__JUNE
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__JULY
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__AUG
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__SEPT
+    WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name": "anom__Winter
+    JAN-FEB WINDSPEED (Meter per second)", "required": true}, {"type": "double", "name":
+    "anom__Summer MAR-MAY WINDSPEED (Meter per second)", "required": true}, {"type":
+    "double", "name": "anom__Rainy JUN-SEP WINDSPEED (Meter per second)", "required":
+    true}, {"type": "double", "name": "rain_total_JanMay", "required": true}, {"type":
+    "double", "name": "rain_anomaly_JanMay", "required": true}, {"type": "double",
+    "name": "rain_ratio_JanMay", "required": true}, {"type": "double", "name": "rain_total_JunAug",
+    "required": true}, {"type": "double", "name": "rain_anomaly_JunAug", "required":
+    true}, {"type": "double", "name": "rain_ratio_JunAug", "required": true}, {"type":
+    "double", "name": "rain_total_JunSep", "required": true}, {"type": "double", "name":
+    "rain_anomaly_JunSep", "required": true}, {"type": "double", "name": "rain_ratio_JunSep",
+    "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-04 04:25:43.312718'

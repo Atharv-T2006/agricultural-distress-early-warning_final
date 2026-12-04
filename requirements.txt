@@ -1,0 +1,7 @@
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+scikit-learn==1.9.1
+skops==0.16.0
+xlrd==2.0.2
+mlflow==3.18.0

@@ -1,0 +1,32 @@
+{
+  "project": "Agricultural Distress Early Warning",
+  "registered_model_name": "AgriculturalDistressEarlyWarning",
+  "selected_stage": "Pre-harvest (+Jan-Sep weather)",
+  "imputation": "knn",
+  "model": "Random Forest",
+  "feature_count": 198,
+  "random_state": 42,
+  "alert_budget": 0.2,
+  "threshold_objective": "alert_budget",
+  "alert_threshold": 0.2737301470205035,
+  "train_end_year": 2006,
+  "validation_end_year": 2009,
+  "test_start_year_exclusive": 2009,
+  "validation_pr_auc": 0.39225653565198,
+  "test_metrics": {
+    "Accuracy": 0.7629139072847683,
+    "Balanced_Accuracy": 0.6007890769510409,
+    "Precision": 0.26732673267326734,
+    "Recall": 0.37327188940092165,
+    "F1": 0.31153846153846154,
+    "Lift": 1.8601998448692796,
+    "PR_AUC": 0.26488380152060176,
+    "ROC_AUC": 0.7159928861897278,
+    "TN": 1071,
+    "FP": 222,
+    "FN": 136,
+    "TP": 81,
+    "Alerts": 303
+  },
+  "target_definition": "rice-yield distress proxy: current yield below 80% of prior three-year mean"
+}

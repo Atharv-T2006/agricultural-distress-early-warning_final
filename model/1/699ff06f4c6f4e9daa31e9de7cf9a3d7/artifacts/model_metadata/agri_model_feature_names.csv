@@ -1,0 +1,199 @@
+feature_name
+RICE AREA (1000 ha)__lag1
+RICE PRODUCTION (1000 tons)__lag1
+RICE YIELD (Kg per ha)__lag1
+PEARL MILLET AREA (1000 ha)__lag1
+PEARL MILLET PRODUCTION (1000 tons)__lag1
+PEARL MILLET YIELD (Kg per ha)__lag1
+CHICKPEA AREA (1000 ha)__lag1
+CHICKPEA PRODUCTION (1000 tons)__lag1
+CHICKPEA YIELD (Kg per ha)__lag1
+GROUNDNUT AREA (1000 ha)__lag1
+GROUNDNUT PRODUCTION (1000 tons)__lag1
+GROUNDNUT YIELD (Kg per ha)__lag1
+SUGARCANE AREA (1000 ha)__lag1
+SUGARCANE PRODUCTION (1000 tons)__lag1
+SUGARCANE YIELD (Kg per ha)__lag1
+GROSS CROPPED AREA (1000 ha)__lag1
+NITROGEN CONSUMPTION (tons)__lag1
+PHOSPHATE CONSUMPTION (tons)__lag1
+POTASH CONSUMPTION (tons)__lag1
+TOTAL FERTILISER CONSUMPTION (tons)__lag1
+GROSS IRRIGATED AREA (1000 ha)__lag1
+JANUARY MAXIMUM TEMPERATURE (Centigrate)__lag1
+FEBRUARY MAXIMUM TEMPERATURE (Centigrate)__lag1
+MARCH MAXIMUM TEMPERATURE (Centigrate)__lag1
+APRIL MAXIMUM TEMPERATURE (Centigrate)__lag1
+MAY MAXIMUM TEMPERATURE (Centigrate)__lag1
+JUNE MAXIMUM TEMPERATURE (Centigrate)__lag1
+JULY MAXIMUM TEMPERATURE (Centigrate)__lag1
+AUGUST MAXIMUM TEMPERATURE (Centigrate)__lag1
+SEPTEMBER MAXIMUM TEMPERATURE (Centigrate)__lag1
+OCTOBER MAXIMUM TEMPERATURE (Centigrate)__lag1
+NOVEMBER MAXIMUM TEMPERATURE (Centigrate)__lag1
+DECEMBER MAXIMUM TEMPERATURE (Centigrate)__lag1
+Winter JAN-FEB MAXIMUM TEMPERATURE (Centigrate)__lag1
+Summer MAR-MAY MAXIMUM TEMPERATURE (Centigrate)__lag1
+Rainy JUN-SEP MAXIMUM TEMPERATURE (Centigrate)__lag1
+Autumn OCT-DEC MAXIMUM TEMPERATURE (Centigrate)__lag1
+JANUARY MINIMUM TEMPERATURE (Centigrate)__lag1
+FEBRUARY MINIMUM TEMPERATURE (Centigrate)__lag1
+MARCH MINIMUM TEMPERATURE (Centigrate)__lag1
+APRIL MINIMUM TEMPERATURE (Centigrate)__lag1
+MAY MINIMUM TEMPERATURE (Centigrate)__lag1
+JUNE MINIMUM TEMPERATURE (Centigrate)__lag1
+JULY MINIMUM TEMPERATURE (Centigrate)__lag1
+AUGUST MINIMUM TEMPERATURE (Centigrate)__lag1
+SEPTEMBER MINIMUM TEMPERATURE (Centigrate)__lag1
+OCTOBER MINIMUM TEMPERATURE (Centigrate)__lag1
+NOVEMBER MINIMUM TEMPERATURE (Centigrate)__lag1
+DECEMBER MINIMUM TEMPERATURE (Centigrate)__lag1
+Winter JAN-FEB MINIMUM TEMPERATURE (Centigrate)__lag1
+Summer MAR-MAY MINIMUM TEMPERATURE (Centigrate)__lag1
+Rainy JUN-SEP MINIMUM TEMPERATURE (Centigrate)__lag1
+Autumn OCT-DEC MINIMUM TEMPERATURE (Centigrate)__lag1
+JANUARY PERCIPITATION (Millimeters)__lag1
+FEBRUARY PERCIPITATION (Millimeters)__lag1
+MARCH PERCIPITATION (Millimeters)__lag1
+APRIL PERCIPITATION (Millimeters)__lag1
+MAY PERCIPITATION (Millimeters)__lag1
+JUNE PERCIPITATION (Millimeters)__lag1
+JULY PERCIPITATION (Millimeters)__lag1
+AUGUST PERCIPITATION (Millimeters)__lag1
+SEPTEMBER PERCIPITATION (Millimeters)__lag1
+OCTOBER PERCIPITATION (Millimeters)__lag1
+NOVEMBER PERCIPITATION (Millimeters)__lag1
+DECEMBER PERCIPITATION (Millimeters)__lag1
+Winter JAN-FEB PERCIPITATION (Millimeters)__lag1
+Summer MAR-MAY PERCIPITATION (Millimeters)__lag1
+Rainy JUN-SEP PERCIPITATION (Millimeters)__lag1
+Autumn OCT-DEC PERCIPITATION (Millimeters)__lag1
+JANUARY ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+FEBRUARY ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+MARCH ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+APRIL ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+MAY ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+JUNE ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+JULY ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+AUGUST ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+SEPTEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+OCTOBER ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+NOVEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+DECEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+Winter JAN-FEB ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+Summer MAR-MAY ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+Rainy JUN-SEP ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+Autumn OCT-DEC ACTUAL EVAPOTRANSPIRATION (Millimeters)__lag1
+JAN WINDSPEED (Meter per second)__lag1
+FEB WINDSPEED (Meter per second)__lag1
+MARCH WINDSPEED (Meter per second)__lag1
+APRIL WINDSPEED (Meter per second)__lag1
+MAY WINDSPEED (Meter per second)__lag1
+JUNE WINDSPEED (Meter per second)__lag1
+JULY WINDSPEED (Meter per second)__lag1
+AUG WINDSPEED (Meter per second)__lag1
+SEPT WINDSPEED (Meter per second)__lag1
+OCT WINDSPEED (Meter per second)__lag1
+NOV WINDSPEED (Meter per second)__lag1
+DEC WINDSPEED (Meter per second)__lag1
+Winter JAN-FEB WINDSPEED (Meter per second)__lag1
+Summer MAR-MAY WINDSPEED (Meter per second)__lag1
+Rainy JUN-SEP WINDSPEED (Meter per second)__lag1
+Autumn OCT-DEC WINDSPEED (Meter per second)__lag1
+RICE AREA (1000 ha)__lag2
+RICE PRODUCTION (1000 tons)__lag2
+RICE YIELD (Kg per ha)__lag2
+RICE AREA (1000 ha)__lag3
+RICE PRODUCTION (1000 tons)__lag3
+RICE YIELD (Kg per ha)__lag3
+yield_mean_prev3
+yield_lag1_vs_prev2_3
+yield_cv_prev3
+prior_distress_rate
+state_Andhra Pradesh
+state_Assam
+state_Bihar
+state_Chhattisgarh
+state_Gujarat
+state_Himachal Pradesh
+state_Jharkhand
+state_Karnataka
+state_Kerala
+state_Madhya Pradesh
+state_Maharashtra
+state_Orissa
+state_Rajasthan
+state_Tamil Nadu
+state_Telangana
+state_Uttar Pradesh
+state_Uttarakhand
+state_West Bengal
+anom__JANUARY MAXIMUM TEMPERATURE (Centigrate)
+anom__FEBRUARY MAXIMUM TEMPERATURE (Centigrate)
+anom__MARCH MAXIMUM TEMPERATURE (Centigrate)
+anom__APRIL MAXIMUM TEMPERATURE (Centigrate)
+anom__MAY MAXIMUM TEMPERATURE (Centigrate)
+anom__JUNE MAXIMUM TEMPERATURE (Centigrate)
+anom__JULY MAXIMUM TEMPERATURE (Centigrate)
+anom__AUGUST MAXIMUM TEMPERATURE (Centigrate)
+anom__SEPTEMBER MAXIMUM TEMPERATURE (Centigrate)
+anom__Winter JAN-FEB MAXIMUM TEMPERATURE (Centigrate)
+anom__Summer MAR-MAY MAXIMUM TEMPERATURE (Centigrate)
+anom__Rainy JUN-SEP MAXIMUM TEMPERATURE (Centigrate)
+anom__JANUARY MINIMUM TEMPERATURE (Centigrate)
+anom__FEBRUARY MINIMUM TEMPERATURE (Centigrate)
+anom__MARCH MINIMUM TEMPERATURE (Centigrate)
+anom__APRIL MINIMUM TEMPERATURE (Centigrate)
+anom__MAY MINIMUM TEMPERATURE (Centigrate)
+anom__JUNE MINIMUM TEMPERATURE (Centigrate)
+anom__JULY MINIMUM TEMPERATURE (Centigrate)
+anom__AUGUST MINIMUM TEMPERATURE (Centigrate)
+anom__SEPTEMBER MINIMUM TEMPERATURE (Centigrate)
+anom__Winter JAN-FEB MINIMUM TEMPERATURE (Centigrate)
+anom__Summer MAR-MAY MINIMUM TEMPERATURE (Centigrate)
+anom__Rainy JUN-SEP MINIMUM TEMPERATURE (Centigrate)
+anom__JANUARY PERCIPITATION (Millimeters)
+anom__FEBRUARY PERCIPITATION (Millimeters)
+anom__MARCH PERCIPITATION (Millimeters)
+anom__APRIL PERCIPITATION (Millimeters)
+anom__MAY PERCIPITATION (Millimeters)
+anom__JUNE PERCIPITATION (Millimeters)
+anom__JULY PERCIPITATION (Millimeters)
+anom__AUGUST PERCIPITATION (Millimeters)
+anom__SEPTEMBER PERCIPITATION (Millimeters)
+anom__Winter JAN-FEB PERCIPITATION (Millimeters)
+anom__Summer MAR-MAY PERCIPITATION (Millimeters)
+anom__Rainy JUN-SEP PERCIPITATION (Millimeters)
+anom__JANUARY ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__FEBRUARY ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__MARCH ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__APRIL ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__MAY ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__JUNE ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__JULY ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__AUGUST ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__SEPTEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__Winter JAN-FEB ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__Summer MAR-MAY ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__Rainy JUN-SEP ACTUAL EVAPOTRANSPIRATION (Millimeters)
+anom__JAN WINDSPEED (Meter per second)
+anom__FEB WINDSPEED (Meter per second)
+anom__MARCH WINDSPEED (Meter per second)
+anom__APRIL WINDSPEED (Meter per second)
+anom__MAY WINDSPEED (Meter per second)
+anom__JUNE WINDSPEED (Meter per second)
+anom__JULY WINDSPEED (Meter per second)
+anom__AUG WINDSPEED (Meter per second)
+anom__SEPT WINDSPEED (Meter per second)
+anom__Winter JAN-FEB WINDSPEED (Meter per second)
+anom__Summer MAR-MAY WINDSPEED (Meter per second)
+anom__Rainy JUN-SEP WINDSPEED (Meter per second)
+rain_total_JanMay
+rain_anomaly_JanMay
+rain_ratio_JanMay
+rain_total_JunAug
+rain_anomaly_JunAug
+rain_ratio_JunAug
+rain_total_JunSep
+rain_anomaly_JunSep
+rain_ratio_JunSep

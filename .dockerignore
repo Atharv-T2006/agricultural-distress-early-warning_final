@@ -1,0 +1,13 @@
+.venv/
+venv/
+.git/
+.github/
+__pycache__/
+*.pyc
+mlruns/
+outputs/
+crop_data.xls
+*.pbix
+*.sas
+tests/
+agri_distress_pipeline*.py

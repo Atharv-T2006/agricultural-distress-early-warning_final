@@ -1,0 +1,114 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# TESTING & COVERAGE
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# IDE & EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# TEMPORARY & LOG FILES
+# ==========================================
+*.log
+*.tmp
+*.bak
+*.temp
+
+# ==========================================
+# MLFLOW EXPERIMENT TRACKING
+# ==========================================
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# ==========================================
+# SOURCE DATA & GENERATED OUTPUTS
+# ==========================================
+crop_data.xls
+outputs/
+app_data/
+
+# ==========================================
+# OLD GENERATED CHARTS
+# ==========================================
+/01_yield_trend_and_distress_rate (1).png
+/02_missingness (1).png
+/03_state_yield (1).png
+/04_precision_recall_curve (1).png
+/05_confusion_matrix.png
+/06_feature_importance.png
+/07_state_alert_rate.png
+/08_risk_counts.png
+
+# ==========================================
+# OLD GENERATED CSV FILES
+# ==========================================
+/agri_predictions.csv
+/agri_district_risk.csv
+/agri_state_risk.csv
+
+# ==========================================
+# JUPYTER
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# DOCKER
+# ==========================================
+.docker/
+
+# ==========================================
+# BUILD & DISTRIBUTION
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/

@@ -1278,3 +1278,5 @@ print("7. Risk scores need human review and external validation before any")
 print("   operational use.")
 print("\nPIPELINE COMPLETED.")
 
+
+# CI/CD TEST: Checking automated pipeline
